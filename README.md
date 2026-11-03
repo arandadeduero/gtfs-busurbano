@@ -60,7 +60,9 @@ Estos datos pueden ser utilizados para:
 
 ## Licencia
 
-Consulta el archivo `LICENSE` para información sobre los términos de uso de estos datos.
+[Licencia Pública de la Unión Europea (EUPL) v1.2](LICENSE), © Ayuntamiento de Aranda de Duero. Es la licencia común de todo el software del Ayuntamiento: ver [arandadeduero/licencia](https://github.com/arandadeduero/licencia).
+
+Los datos extraídos de OpenStreetMap (`osm/` y `app/places.json`) conservan su licencia [ODbL](https://www.openstreetmap.org/copyright) © colaboradores de OpenStreetMap.
 
 ## Recursos adicionales
 
